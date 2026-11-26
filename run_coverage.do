@@ -1,5 +1,6 @@
 catch {quit -sim}
 onerror {abort}
+onbreak {resume}
 vlib work
 vlog -sv +cover=bcesft apb_slave.sv
 vlog -sv tb_apb_slave.sv

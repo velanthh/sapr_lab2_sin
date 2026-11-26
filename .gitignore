@@ -12,3 +12,4 @@ coverage_modelsim.txt
 coverage_modelsim_summary.txt
 coverage_html/
 obj_dir/
+results/build_verilator.log

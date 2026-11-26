@@ -164,6 +164,16 @@ module TB;
         apb_read(32'h7100_0000, 32'b0, 1'b1);
         apb_write(32'h7100_0000, 32'b0, 1'b1);
 
+        // Exercise every address bit, including high bits of the peripheral address.
+        for (index = 0; index < 32; index = index + 1) begin
+            if (index != 2) begin
+                apb_read(BASE_ADDR ^ (32'b1 << index), 32'b0, 1'b1);
+                apb_write(BASE_ADDR ^ (32'b1 << index), 32'b0, 1'b1);
+            end
+        end
+        apb_read(BASE_ADDR, 32'h8000_0005, 1'b0);
+        apb_read(BASE_ADDR + 32'h04, 32'h0000_7071, 1'b0);
+
         // Idle and SETUP must not change stored data or signal completion.
         @(negedge pclk);
         paddr = BASE_ADDR;

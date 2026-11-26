@@ -1,4 +1,5 @@
 catch {quit -sim}
+onbreak {resume}
 vlib work
 vlog -sv apb_slave.sv
 vlog -sv tb_apb_slave.sv
