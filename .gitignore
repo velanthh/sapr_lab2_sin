@@ -1,0 +1,14 @@
+work/
+db/
+incremental_db/
+simulation/
+output_files/
+modelsim.ini
+transcript
+*.wlf
+*.ucdb
+*.qws
+coverage_modelsim.txt
+coverage_modelsim_summary.txt
+coverage_html/
+obj_dir/
