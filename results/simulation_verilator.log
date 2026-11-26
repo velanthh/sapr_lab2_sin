@@ -1,0 +1,30 @@
+SIN index=0 control=00000000 result=00000000
+SIN index=1 control=00000001 result=00007071
+SIN index=2 control=00000002 result=00010000
+SIN index=3 control=00000003 result=00007071
+SIN index=4 control=00000004 result=00000000
+SIN index=5 control=80000005 result=00007071
+SIN index=6 control=80000006 result=00010000
+SIN index=7 control=80000007 result=00007071
+SIN index=0 control=00000000 result=00000000
+SIN index=1 control=00000001 result=00007071
+SIN index=2 control=00000002 result=00010000
+SIN index=3 control=00000003 result=00007071
+SIN index=4 control=00000004 result=00000000
+SIN index=5 control=80000005 result=00007071
+SIN index=6 control=80000006 result=00010000
+SIN index=7 control=80000007 result=00007071
+SIN index=5 control=80000005 result=00007071
+SIN index=7 control=80000007 result=00007071
+SIN index=6 control=80000006 result=00010000
+SIN index=5 control=80000005 result=00007071
+SIN index=4 control=00000004 result=00000000
+SIN index=3 control=00000003 result=00007071
+SIN index=2 control=00000002 result=00010000
+SIN index=1 control=00000001 result=00007071
+SIN index=0 control=00000000 result=00000000
+PASS: 25 angle checks, APB access and reset checks
+- tb_apb_slave.sv:230: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 10us; walltime 0.002 s; speed 4.499 ms/s
+- Verilator: cpu 0.002 s on 1 threads; alloced 65 MB
